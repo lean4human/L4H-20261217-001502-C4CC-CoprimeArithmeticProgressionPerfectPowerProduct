@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001502-C4CC-CoprimeArithmeticProgressionPerfectPowerProduct",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bb915ed22f6666b65c17b9b44bc3c2db359d5d438885fa1794782e5c0135a454",
+      "source": {
+        "revision": "88155c640bd78190a9712422b9cba520c8eeb528",
+        "path": "README.md",
+        "sha256": "49d5239f7e97772550cefa22c39552e8c3119ccdbe12429803d09626372c616d",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems no. 672, main question. The transcription cites Er97c and Va99, item 1.32. Shorey and Tijdeman (1990), printed p. 307, equation (1.1) and the paragraph immediately following it. Erdős Problems 第 672 题主问题。题页引 Er97c 与 Va99 第 1.32 题。另见 Shorey 与 Tijdeman（1990）印刷页第 307 页式（1.1）及其下一段。",
+        "prior_credit": "Shorey and Tijdeman credit Erdős with the conjecture that a perfect-power product forces at most three terms. Erdős and Selfridge proved the result for common difference one. Győry, Hajdu and Pintér proved nonexistence for lengths four through thirty-four. Bennett and Siksek bounded the prime exponent for sufficiently large lengths.\nShorey 与 Tijdeman 记载了埃尔德什的猜想，即乘积为完全幂时至多有三项。埃尔德什与塞尔弗里奇证明了公差为一的情形。Győry、Hajdu 与 Pintér 证明了四至三十四项时无解。Bennett 与 Siksek 对充分长数列的解给出了素数指数上界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Can the product of a coprime positive arithmetic progression $n,n+d,\\ldots,n+(k-1)d$ of length $k\\ge 4$ be a perfect power?\n\nDo there exist $n,d,k,y,\\ell$ satisfying the conditions below for which the following equation holds?\n$$\\prod_{i=0}^{k-1}(n+id)=y^\\ell$$",
+          "title": "Can a coprime positive arithmetic progression of at least four terms have a perfect-power product?",
+          "value": "A proof of the existential statement gives a specific progression with a perfect-power product. Its negation would extend the known exclusions to every length at least four and every positive coprime choice of first term and common difference."
+        },
+        "zh": {
+          "statement": "首项与公差互素的正整数等差数列 $n,n+d,\\ldots,n+(k-1)d$ 有 $k\\ge 4$ 项。各项之积能是完全幂吗？\n\n是否存在满足下列条件的 $n,d,k,y,\\ell$，使下面的等式成立？\n$$\\prod_{i=0}^{k-1}(n+id)=y^\\ell$$",
+          "title": "首项与公差互素的至少四项正整数等差数列之积能是完全幂吗？",
+          "value": "证明这个存在命题，可以给出一列乘积为完全幂的具体等差数列。证明它的否定，则可把已有的排除结果推广到任意至少四项、首项与公差均为正整数且互素的等差数列。"
+        }
+      }
+    }
+  }
 }
